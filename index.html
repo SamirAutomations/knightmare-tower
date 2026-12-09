@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23231636'/%3E%3Cpath d='M32 10 L46 22 L42 52 L22 52 L18 22 Z' fill='%23facc15' stroke='%23140d1c' stroke-width='4'/%3E%3Crect x='22' y='28' width='20' height='8' rx='2' fill='%23140d1c'/%3E%3Crect x='26' y='30' width='4' height='4' fill='%2338bdf8'/%3E%3Crect x='34' y='30' width='4' height='4' fill='%2338bdf8'/%3E%3C/svg%3E"
+    />
+    <title>Knightmare Tower</title>
+  </head>
+  <body class="bg-[#0e0a14] text-amber-50 overflow-hidden select-none">
+    <div id="app" class="relative w-screen h-screen flex items-center justify-center overflow-hidden">
+      <!-- Centered 9:16 arcade frame -->
+      <div
+        id="game-shell"
+        class="relative aspect-[9/16] h-full max-h-screen max-w-full bg-[#1a1324] shadow-[0_0_60px_rgba(0,0,0,0.9)] border-x-4 border-[#3a284c] overflow-hidden"
+      >
+        <canvas id="game-canvas" class="block w-full h-full touch-none cursor-crosshair"></canvas>
+        <div id="hud-layer" class="pointer-events-none absolute inset-0 z-10"></div>
+        <div id="modal-layer" class="pointer-events-none absolute inset-0 z-20"></div>
+        <div id="banner-layer" class="pointer-events-none absolute inset-x-0 top-16 z-30 flex flex-col items-center gap-2 px-3"></div>
+        <div id="debug-layer" class="hidden absolute top-2 left-2 z-40"></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
